@@ -1,0 +1,23 @@
+:root{--gh-white:#FFFFFF;--gh-black:#000000;--gh-red:#FF5555;--gh-salmon:#FF937E;--gh-lgreen:#C1E59F;--gh-mgreen:#A3D78A}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;background-color:var(--gh-black);color:var(--gh-white)}
+.gh-glass{backdrop-filter:saturate(160%) blur(12px);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+.gh-glow{box-shadow:0 0 24px rgba(255,255,255,.25)}
+.gh-btn{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.2rem;border-radius:.75rem;background:linear-gradient(90deg,var(--gh-red),var(--gh-salmon),var(--gh-lgreen),var(--gh-mgreen));color:var(--gh-white);font-weight:600;transition:transform .2s ease,box-shadow .2s ease;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.gh-btn,a.gh-btn{text-decoration:none}
+.gh-btn:hover{transform:translateY(-1px);box-shadow:0 0 28px rgba(255,255,255,.35)}
+.gh-btn-outline{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.2rem;border-radius:.75rem;border:1px solid rgba(255,255,255,.4);color:var(--gh-white);background:rgba(0,0,0,.35)}
+.gh-btn-outline,a.gh-btn-outline{text-decoration:none}
+.gh-heading{letter-spacing:.02em}
+.gh-splash{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:9999;background:radial-gradient(120% 120% at 50% 50%,rgba(255,255,255,.08),rgba(0,0,0,.96))}
+.gh-splash-inner{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.gh-progress{width:280px;height:6px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.gh-progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gh-red),var(--gh-salmon),var(--gh-lgreen),var(--gh-mgreen))}
+.gh-hidden{opacity:0;pointer-events:none;transition:opacity .5s ease}
+.gh-hero{min-height:100vh;display:grid;grid-template-columns:1fr;place-items:center}
+.gh-hero-content{max-width:980px;padding:2rem;text-align:center}
+.gh-hero-title{font-size:clamp(2rem,4vw,4rem);font-weight:700;color:var(--gh-white)}
+.gh-hero-sub{margin-top:1rem;color:#cbd5e1}
+.gh-cta{display:flex;gap:1rem;justify-content:center;margin-top:1.5rem}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+.gh-glow{box-shadow:none}}
